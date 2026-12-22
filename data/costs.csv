@@ -1,0 +1,10 @@
+sector,cost_item,amount,currency
+BFSI,Faculty and design,84000,USD
+BFSI,Venue and travel,21000,USD
+BFSI,Participant time,46000,USD
+Energy,Faculty and design,84000,USD
+Energy,Venue and travel,99000,AED
+Energy,Participant time,52000,USD
+Defence,Faculty and design,90000,USD
+Defence,Venue and travel,30000,USD
+Defence,Participant time,58000,USD

@@ -1,0 +1,121 @@
+participant_id,kpi_code,kpi_name,unit,better_direction,baseline,day180
+P001,BFSI_K1,"Complaints per 1,000 accounts","per 1,000 accounts",lower,3.94,3.46
+P001,BFSI_K2,Regretted attrition,%,lower,15.13,13.0
+P002,BFSI_K1,"Complaints per 1,000 accounts","per 1,000 accounts",lower,4.56,3.78
+P002,BFSI_K2,Regretted attrition,%,lower,12.21,10.33
+P003,BFSI_K1,"Complaints per 1,000 accounts","per 1,000 accounts",lower,3.63,3.04
+P003,BFSI_K2,Regretted attrition,%,lower,12.75,11.31
+P004,BFSI_K1,"Complaints per 1,000 accounts","per 1,000 accounts",lower,4.51,3.79
+P004,BFSI_K2,Regretted attrition,%,lower,14.85,12.92
+P005,BFSI_K1,"Complaints per 1,000 accounts","per 1,000 accounts",lower,4.06,3.38
+P005,BFSI_K2,Regretted attrition,%,lower,15.51,12.62
+P006,BFSI_K1,"Complaints per 1,000 accounts","per 1,000 accounts",lower,4.05,3.56
+P006,BFSI_K2,Regretted attrition,%,lower,15.0,13.08
+P007,BFSI_K1,"Complaints per 1,000 accounts","per 1,000 accounts",lower,4.66,3.97
+P007,BFSI_K2,Regretted attrition,%,lower,12.82,11.15
+P008,BFSI_K1,"Complaints per 1,000 accounts","per 1,000 accounts",lower,3.81,3.32
+P008,BFSI_K2,Regretted attrition,%,lower,14.69,12.85
+P009,BFSI_K1,"Complaints per 1,000 accounts","per 1,000 accounts",lower,4.17,3.66
+P009,BFSI_K2,Regretted attrition,%,lower,12.37,10.21
+P010,BFSI_K1,"Complaints per 1,000 accounts","per 1,000 accounts",lower,4.69,
+P010,BFSI_K2,Regretted attrition,%,lower,15.29,
+P011,BFSI_K1,"Complaints per 1,000 accounts","per 1,000 accounts",lower,3.6,3.0
+P011,BFSI_K2,Regretted attrition,%,lower,14.55,12.25
+P012,BFSI_K1,"Complaints per 1,000 accounts","per 1,000 accounts",lower,4.62,4.09
+P012,BFSI_K2,Regretted attrition,%,lower,15.63,13.72
+P013,BFSI_K1,"Complaints per 1,000 accounts","per 1,000 accounts",lower,4.45,4.13
+P013,BFSI_K2,Regretted attrition,%,lower,14.04,13.41
+P014,BFSI_K1,"Complaints per 1,000 accounts","per 1,000 accounts",lower,3.66,3.45
+P014,BFSI_K2,Regretted attrition,%,lower,13.15,12.29
+P015,BFSI_K1,"Complaints per 1,000 accounts","per 1,000 accounts",lower,3.96,3.7
+P015,BFSI_K2,Regretted attrition,%,lower,14.91,14.19
+P016,BFSI_K1,"Complaints per 1,000 accounts","per 1,000 accounts",lower,3.67,3.44
+P016,BFSI_K2,Regretted attrition,%,lower,14.73,14.58
+P017,BFSI_K1,"Complaints per 1,000 accounts","per 1,000 accounts",lower,4.34,4.14
+P017,BFSI_K2,Regretted attrition,%,lower,14.46,13.43
+P018,BFSI_K1,"Complaints per 1,000 accounts","per 1,000 accounts",lower,3.57,3.42
+P018,BFSI_K2,Regretted attrition,%,lower,15.62,14.45
+P019,BFSI_K1,"Complaints per 1,000 accounts","per 1,000 accounts",lower,4.8,4.57
+P019,BFSI_K2,Regretted attrition,%,lower,15.29,14.31
+P020,BFSI_K1,"Complaints per 1,000 accounts","per 1,000 accounts",lower,3.96,3.74
+P020,BFSI_K2,Regretted attrition,%,lower,12.69,12.62
+P021,EN_K1,Safety observations per month,observations/month,higher,6.42,7.31
+P021,EN_K2,Regretted attrition,%,lower,11.23,9.38
+P022,EN_K1,Safety observations per month,observations/month,higher,6.51,7.71
+P022,EN_K2,Regretted attrition,%,lower,10.64,9.0
+P023,EN_K1,Safety observations per month,observations/month,higher,5.91,6.77
+P023,EN_K2,Regretted attrition,%,lower,9.38,8.23
+P024,EN_K1,Safety observations per month,observations/month,higher,5.64,6.3
+P024,EN_K2,Regretted attrition,%,lower,10.52,8.95
+P025,EN_K1,Safety observations per month,observations/month,higher,6.26,7.37
+P025,EN_K2,Regretted attrition,%,lower,12.25,10.49
+P026,EN_K1,Safety observations per month,observations/month,higher,6.78,7.88
+P026,EN_K2,Regretted attrition,%,lower,9.73,8.09
+P027,EN_K1,Safety observations per month,observations/month,higher,5.42,6.22
+P027,EN_K2,Regretted attrition,%,lower,0.094,0.081
+P028,EN_K1,Safety observations per month,observations/month,higher,6.45,7.59
+P028,EN_K2,Regretted attrition,%,lower,10.48,8.88
+P029,EN_K1,Safety observations per month,observations/month,higher,5.36,6.12
+P029,EN_K2,Regretted attrition,%,lower,10.42,8.81
+P030,EN_K1,Safety observations per month,observations/month,higher,6.11,7.12
+P030,EN_K2,Regretted attrition,%,lower,10.29,8.49
+P031,EN_K1,Safety observations per month,observations/month,higher,5.63,
+P031,EN_K2,Regretted attrition,%,lower,10.07,
+P032,EN_K1,Safety observations per month,observations/month,higher,5.98,6.79
+P032,EN_K2,Regretted attrition,%,lower,11.01,9.0
+P033,EN_K1,Safety observations per month,observations/month,higher,6.59,6.92
+P033,EN_K2,Regretted attrition,%,lower,11.61,11.38
+P034,EN_K1,Safety observations per month,observations/month,higher,5.33,5.67
+P034,EN_K2,Regretted attrition,%,lower,9.89,9.59
+P035,EN_K1,Safety observations per month,observations/month,higher,6.8,7.14
+P035,EN_K2,Regretted attrition,%,lower,10.25,9.61
+P036,EN_K1,Safety observations per month,observations/month,higher,5.14,5.24
+P036,EN_K2,Regretted attrition,%,lower,11.88,11.18
+P037,EN_K1,Safety observations per month,observations/month,higher,6.23,6.5
+P037,EN_K2,Regretted attrition,%,lower,11.23,10.86
+P038,EN_K1,Safety observations per month,observations/month,higher,6.24,6.46
+P038,EN_K2,Regretted attrition,%,lower,10.83,10.57
+P039,EN_K1,Safety observations per month,observations/month,higher,6.0,6.15
+P039,EN_K2,Regretted attrition,%,lower,11.99,11.27
+P040,EN_K1,Safety observations per month,observations/month,higher,6.71,6.96
+P040,EN_K2,Regretted attrition,%,lower,12.17,11.21
+P041,DF_K1,Milestones on time,%,higher,64.41,73.78
+P041,DF_K2,National staff share,%,higher,29.55,34.93
+P042,DF_K1,Milestones on time,%,higher,67.22,74.85
+P042,DF_K2,National staff share,%,higher,35.65,41.09
+P043,DF_K1,Milestones on time,%,higher,61.41,71.6
+P043,DF_K2,National staff share,%,higher,31.48,35.3
+P044,DF_K1,Milestones on time,%,higher,63.8,73.13
+P044,DF_K2,National staff share,%,higher,28.71,32.62
+P045,DF_K1,Milestones on time,%,higher,70.4,79.4
+P045,DF_K2,National staff share,%,higher,30.2,34.03
+P046,DF_K1,Milestones on time,%,higher,66.12,74.84
+P046,DF_K2,National staff share,%,higher,27.23,31.13
+P047,DF_K1,Milestones on time,%,higher,69.21,82.35
+P047,DF_K2,National staff share,%,higher,35.27,41.6
+P048,DF_K1,Milestones on time,%,higher,72.5,84.91
+P048,DF_K2,National staff share,%,higher,34.87,41.03
+P049,DF_K1,Milestones on time,%,higher,63.44,73.02
+P049,DF_K2,National staff share,%,higher,28.48,33.74
+P050,DF_K1,Milestones on time,%,higher,64.91,74.45
+P050,DF_K2,National staff share,%,higher,26.66,30.42
+P051,DF_K1,Milestones on time,%,higher,61.13,68.83
+P051,DF_K2,National staff share,%,higher,31.65,37.16
+P052,DF_K1,Milestones on time,%,higher,61.9,
+P052,DF_K2,National staff share,%,higher,26.59,30.5
+P053,DF_K1,Milestones on time,%,higher,71.71,72.32
+P053,DF_K2,National staff share,%,higher,29.31,29.54
+P054,DF_K1,Milestones on time,%,higher,70.07,72.58
+P054,DF_K2,National staff share,%,higher,34.82,37.45
+P055,DF_K1,Milestones on time,%,higher,64.67,67.5
+P055,DF_K2,National staff share,%,higher,33.97,34.89
+P056,DF_K1,Milestones on time,%,higher,71.87,76.37
+P056,DF_K2,National staff share,%,higher,28.89,30.92
+P057,DF_K1,Milestones on time,%,higher,61.55,66.04
+P057,DF_K2,National staff share,%,higher,35.19,35.61
+P058,DF_K1,Milestones on time,%,higher,64.95,67.52
+P058,DF_K2,National staff share,%,higher,35.53,35.9
+P059,DF_K1,Milestones on time,%,higher,70.54,76.16
+P059,DF_K2,National staff share,%,higher,29.32,31.43
+P060,DF_K1,Milestones on time,%,higher,73.61,78.62
+P060,DF_K2,National staff share,%,higher,27.16,28.35

@@ -1,0 +1,62 @@
+participant_id,sector,group,organisation,location,role,team_size,manager_id,l1_relevance_score,status
+P001,BFSI,programme,Bank Beta,Riyadh,Unit manager,18,M001,3.7,completed
+P002,BFSI,programme,Bank Beta,Dubai,Section head,15,M002,4.8,completed
+P003,BFSI,programme,Bank Beta,Riyadh,Unit manager,14,M003,4.6,completed
+P004,BFSI,programme,Bank Alpha,Riyadh,Section head,15,M004,4.2,completed
+P005,BFSI,programme,Bank Beta,Riyadh,Team lead,9,M005,4.5,completed
+P006,BFSI,programme,Bank Alpha,Dubai,Section head,13,M006,3.8,completed
+P007,BFSI,programme,Bank Beta,Riyadh,Section head,13,M007,4.1,completed
+P008,BFSI,programme,Bank Alpha,Riyadh,Section head,15,M008,3.5,completed
+P009,BFSI,programme,Bank Beta,Dubai,Unit manager,13,M009,4.1,completed
+P010,BFSI,programme,Bank Alpha,Riyadh,Unit manager,11,M010,3.6,dropped
+P011,BFSI,programme,Bank Beta,Dubai,Unit manager,9,M011,4.7,completed
+P012,BFSI,programme,Bank Beta,Riyadh,Section head,8,M012,3.5,completed
+P013,BFSI,waitlist,Bank Beta,Riyadh,Unit manager,17,M013,,completed
+P014,BFSI,waitlist,Bank Alpha,Riyadh,Section head,18,M014,,completed
+P015,BFSI,waitlist,Bank Beta,Dubai,Section head,15,M015,,completed
+P016,BFSI,waitlist,Bank Beta,Dubai,Department manager,6,M016,,completed
+P017,BFSI,waitlist,Bank Alpha,Riyadh,Section head,14,M017,,completed
+P018,BFSI,waitlist,Bank Alpha,Riyadh,Section head,6,M018,,completed
+P019,BFSI,waitlist,Bank Alpha,Riyadh,Team lead,18,M019,,completed
+P020,BFSI,waitlist,Bank Beta,Riyadh,Department manager,9,M020,,completed
+P021,Energy,programme,Energy Co Two,Dammam,Department manager,14,M021,3.7,completed
+P022,Energy,programme,Energy Co Two,Abu Dhabi,Team lead,18,M022,3.6,completed
+P023,Energy,programme,Energy Co One,Dammam,Department manager,14,M023,3.9,completed
+P024,Energy,programme,Energy Co Two,Abu Dhabi,Department manager,9,M024,3.9,completed
+P025,Energy,programme,Energy Co Two,Abu Dhabi,Team lead,10,M025,3.8,completed
+P026,Energy,programme,Energy Co One,Abu Dhabi,Unit manager,13,M026,3.7,completed
+P027,Energy,programme,Energy Co Two,Dammam,Department manager,16,M027,4.6,completed
+P028,Energy,programme,Energy Co Two,Dammam,Department manager,16,M028,4.6,completed
+P029,Energy,programme,Energy Co One,Dammam,Unit manager,9,M029,4.7,completed
+P030,Energy,programme,Energy Co Two,Dammam,Department manager,14,M030,3.8,completed
+P031,Energy,programme,Energy Co One,Abu Dhabi,Department manager,16,M031,3.8,dropped
+P032,Energy,programme,Energy Co One,Abu Dhabi,Team lead,14,M032,4.5,completed
+P033,Energy,waitlist,Energy Co Two,Dammam,Section head,8,M033,,completed
+P034,Energy,waitlist,Energy Co One,Abu Dhabi,Unit manager,14,M034,,completed
+P035,Energy,waitlist,Energy Co One,Dammam,Section head,11,M035,,completed
+P036,Energy,waitlist,Energy Co One,Dammam,Department manager,17,M036,,completed
+P037,Energy,waitlist,Energy Co One,Dammam,Team lead,7,M037,,completed
+P038,Energy,waitlist,Energy Co One,Dammam,Team lead,9,M038,,completed
+P039,Energy,waitlist,Energy Co Two,Abu Dhabi,Department manager,10,M039,,completed
+P040,Energy,waitlist,Energy Co Two,Abu Dhabi,Unit manager,17,M040,,completed
+P041,Defence,programme,Defence Systems Co,Riyadh,Team lead,17,M041,4.4,completed
+P042,Defence,programme,Defence Systems Co,Riyadh,Unit manager,5,M042,4.4,completed
+P043,Defence,programme,Defence Systems Co,Riyadh,Unit manager,18,M043,3.9,completed
+P044,Defence,programme,Defence Systems Co,Riyadh,Team lead,17,M044,3.7,completed
+P045,Defence,programme,Defence Systems Co,Riyadh,Section head,10,M045,3.6,completed
+P046,Defence,programme,Defence Systems Co,Riyadh,Unit manager,17,M046,4.5,completed
+P047,Defence,programme,Defence Systems Co,Riyadh,Team lead,11,M047,3.4,dropped
+P048,Defence,programme,Defence Systems Co,Riyadh,Section head,10,M048,3.9,completed
+P049,Defence,programme,Defence Systems Co,Riyadh,Team lead,16,M049,4.8,completed
+P050,Defence,programme,Defence Systems Co,Riyadh,Section head,18,M050,3.9,completed
+P051,Defence,programme,Defence Systems Co,Riyadh,Team lead,6,M051,4.6,completed
+P052,Defence,programme,Defence Systems Co,Riyadh,Team lead,16,M052,3.5,completed
+P053,Defence,waitlist,Defence Systems Co,Riyadh,Section head,13,M053,,completed
+P054,Defence,waitlist,Defence Systems Co,Riyadh,Team lead,17,M054,,completed
+P055,Defence,waitlist,Defence Systems Co,Riyadh,Team lead,18,M055,,completed
+P056,Defence,waitlist,Defence Systems Co,Riyadh,Section head,9,M056,,completed
+P057,Defence,waitlist,Defence Systems Co,Riyadh,Section head,18,M057,,completed
+P058,Defence,waitlist,Defence Systems Co,Riyadh,Unit manager,10,M058,,completed
+P059,Defence,waitlist,Defence Systems Co,Riyadh,Unit manager,8,M059,,completed
+P060,Defence,waitlist,Defence Systems Co,Riyadh,Team lead,12,M060,,completed
+P005,BFSI,programme,Bank Beta,Riyadh,Team lead,9,M005,4.5,completed

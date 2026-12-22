@@ -1,0 +1,7 @@
+kpi_code,sector,usd_value_per_unit_change,note
+BFSI_K1,BFSI,18000,Illustrative: cost of complaints handling and remediation per 1-point change
+BFSI_K2,BFSI,9500,Illustrative: replacement cost per 1 percentage point of attrition
+EN_K1,Energy,2500,Illustrative: avoided incident cost per extra observation per month
+EN_K2,Energy,8000,Illustrative: replacement cost per 1 percentage point of attrition
+DF_K1,Defence,12000,Illustrative: value of 1 percentage point more milestones on time
+DF_K2,Defence,,Deliberately not monetised: report as an intangible benefit

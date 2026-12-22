@@ -1,0 +1,57 @@
+file,row,record_id,issue,handling,impact
+participants.csv,62,P005,Duplicate participant record,Exclude the repeated record from cohort counts; retain original CSV.,Prevents double counting.
+ratings_360.csv,282,P015,360 rating outside 1–5 scale,Exclude invalid rating from calculation; retain raw value.,Affected observation cannot contribute to valid score.
+ratings_360.csv,423,P022,Zero or negative rater count,Exclude affected rating from calculation.,No valid rater evidence for this observation.
+ratings_360.csv,182,P010,Missing Day-90 rating,Exclude from paired baseline-to-Day-90 comparison.,Reduces available paired observations.
+ratings_360.csv,183,P010,Missing Day-90 rating,Exclude from paired baseline-to-Day-90 comparison.,Reduces available paired observations.
+ratings_360.csv,184,P010,Missing Day-90 rating,Exclude from paired baseline-to-Day-90 comparison.,Reduces available paired observations.
+ratings_360.csv,185,P010,Missing Day-90 rating,Exclude from paired baseline-to-Day-90 comparison.,Reduces available paired observations.
+ratings_360.csv,186,P010,Missing Day-90 rating,Exclude from paired baseline-to-Day-90 comparison.,Reduces available paired observations.
+ratings_360.csv,187,P010,Missing Day-90 rating,Exclude from paired baseline-to-Day-90 comparison.,Reduces available paired observations.
+ratings_360.csv,188,P010,Missing Day-90 rating,Exclude from paired baseline-to-Day-90 comparison.,Reduces available paired observations.
+ratings_360.csv,189,P010,Missing Day-90 rating,Exclude from paired baseline-to-Day-90 comparison.,Reduces available paired observations.
+ratings_360.csv,190,P010,Missing Day-90 rating,Exclude from paired baseline-to-Day-90 comparison.,Reduces available paired observations.
+ratings_360.csv,191,P010,Missing Day-90 rating,Exclude from paired baseline-to-Day-90 comparison.,Reduces available paired observations.
+ratings_360.csv,192,P010,Missing Day-90 rating,Exclude from paired baseline-to-Day-90 comparison.,Reduces available paired observations.
+ratings_360.csv,193,P010,Missing Day-90 rating,Exclude from paired baseline-to-Day-90 comparison.,Reduces available paired observations.
+ratings_360.csv,194,P010,Missing Day-90 rating,Exclude from paired baseline-to-Day-90 comparison.,Reduces available paired observations.
+ratings_360.csv,195,P010,Missing Day-90 rating,Exclude from paired baseline-to-Day-90 comparison.,Reduces available paired observations.
+ratings_360.csv,196,P010,Missing Day-90 rating,Exclude from paired baseline-to-Day-90 comparison.,Reduces available paired observations.
+ratings_360.csv,197,P010,Missing Day-90 rating,Exclude from paired baseline-to-Day-90 comparison.,Reduces available paired observations.
+ratings_360.csv,198,P010,Missing Day-90 rating,Exclude from paired baseline-to-Day-90 comparison.,Reduces available paired observations.
+ratings_360.csv,199,P010,Missing Day-90 rating,Exclude from paired baseline-to-Day-90 comparison.,Reduces available paired observations.
+ratings_360.csv,200,P010,Missing Day-90 rating,Exclude from paired baseline-to-Day-90 comparison.,Reduces available paired observations.
+ratings_360.csv,201,P010,Missing Day-90 rating,Exclude from paired baseline-to-Day-90 comparison.,Reduces available paired observations.
+ratings_360.csv,602,P031,Missing Day-90 rating,Exclude from paired baseline-to-Day-90 comparison.,Reduces available paired observations.
+ratings_360.csv,603,P031,Missing Day-90 rating,Exclude from paired baseline-to-Day-90 comparison.,Reduces available paired observations.
+ratings_360.csv,604,P031,Missing Day-90 rating,Exclude from paired baseline-to-Day-90 comparison.,Reduces available paired observations.
+ratings_360.csv,605,P031,Missing Day-90 rating,Exclude from paired baseline-to-Day-90 comparison.,Reduces available paired observations.
+ratings_360.csv,606,P031,Missing Day-90 rating,Exclude from paired baseline-to-Day-90 comparison.,Reduces available paired observations.
+ratings_360.csv,607,P031,Missing Day-90 rating,Exclude from paired baseline-to-Day-90 comparison.,Reduces available paired observations.
+ratings_360.csv,608,P031,Missing Day-90 rating,Exclude from paired baseline-to-Day-90 comparison.,Reduces available paired observations.
+ratings_360.csv,609,P031,Missing Day-90 rating,Exclude from paired baseline-to-Day-90 comparison.,Reduces available paired observations.
+ratings_360.csv,610,P031,Missing Day-90 rating,Exclude from paired baseline-to-Day-90 comparison.,Reduces available paired observations.
+ratings_360.csv,611,P031,Missing Day-90 rating,Exclude from paired baseline-to-Day-90 comparison.,Reduces available paired observations.
+ratings_360.csv,612,P031,Missing Day-90 rating,Exclude from paired baseline-to-Day-90 comparison.,Reduces available paired observations.
+ratings_360.csv,613,P031,Missing Day-90 rating,Exclude from paired baseline-to-Day-90 comparison.,Reduces available paired observations.
+ratings_360.csv,614,P031,Missing Day-90 rating,Exclude from paired baseline-to-Day-90 comparison.,Reduces available paired observations.
+ratings_360.csv,615,P031,Missing Day-90 rating,Exclude from paired baseline-to-Day-90 comparison.,Reduces available paired observations.
+ratings_360.csv,616,P031,Missing Day-90 rating,Exclude from paired baseline-to-Day-90 comparison.,Reduces available paired observations.
+ratings_360.csv,617,P031,Missing Day-90 rating,Exclude from paired baseline-to-Day-90 comparison.,Reduces available paired observations.
+ratings_360.csv,618,P031,Missing Day-90 rating,Exclude from paired baseline-to-Day-90 comparison.,Reduces available paired observations.
+ratings_360.csv,619,P031,Missing Day-90 rating,Exclude from paired baseline-to-Day-90 comparison.,Reduces available paired observations.
+ratings_360.csv,620,P031,Missing Day-90 rating,Exclude from paired baseline-to-Day-90 comparison.,Reduces available paired observations.
+ratings_360.csv,621,P031,Missing Day-90 rating,Exclude from paired baseline-to-Day-90 comparison.,Reduces available paired observations.
+kpis.csv,20,P010,Missing Day-180 KPI: BFSI_K1,Exclude from paired KPI change calculation.,Reduces available KPI evidence.
+kpis.csv,21,P010,Missing Day-180 KPI: BFSI_K2,Exclude from paired KPI change calculation.,Reduces available KPI evidence.
+kpis.csv,62,P031,Missing Day-180 KPI: EN_K1,Exclude from paired KPI change calculation.,Reduces available KPI evidence.
+kpis.csv,63,P031,Missing Day-180 KPI: EN_K2,Exclude from paired KPI change calculation.,Reduces available KPI evidence.
+kpis.csv,104,P052,Missing Day-180 KPI: DF_K1,Exclude from paired KPI change calculation.,Reduces available KPI evidence.
+participant_estimates.csv,5,P002,Confidence outside 0–100%,Exclude invalid estimate from ROI calculation.,Prevents unsupported high-end ROI.
+participant_estimates.csv,74,P016,Waitlist participant has programme attribution estimate,Exclude from ROI calculation; retain original record.,Prevents waitlist estimates from inflating programme ROI.
+application_log.csv,109,P099,Participant ID not found in participants.csv,Exclude from participant-linked analysis.,Cannot attribute application evidence.
+costs.csv,Multiple rows,Energy,Multiple currencies within sector costs,Do not combine amounts until a documented FX rate is available.,ROI for this sector cannot use an unsupported total cost.
+kpi_value_assumptions.csv,7,DF_K2,KPI has no monetary value assumption,Keep as an intangible benefit; do not monetise.,Exclude from financial ROI.
+participants.csv,11,P010,Participant dropped out,Retain in cohort accounting; exclude unavailable follow-up data.,Report dropout count and denominator transparently.
+participants.csv,32,P031,Participant dropped out,Retain in cohort accounting; exclude unavailable follow-up data.,Report dropout count and denominator transparently.
+participants.csv,48,P047,Participant dropped out,Retain in cohort accounting; exclude unavailable follow-up data.,Report dropout count and denominator transparently.

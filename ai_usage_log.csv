@@ -1,0 +1,10 @@
+
+date,tool_or_model,purpose,example_or_action,result
+2026-12-20,Ollama - Qwen 2.5 1.5B,Generate BFSI sponsor commentary,AI inserted unsupported numerical claims and significance language,Draft rejected by automated validation
+2026-12-20,Ollama - Qwen 2.5 1.5B,Generate BFSI sponsor commentary,AI claimed a 30% increase in application log counts without supporting data,Draft rejected by automated validation
+2026-12-20,Ollama - Qwen 2.5 1.5B,Generate BFSI sponsor commentary,AI used causal language and described outcomes as programme impact,Draft rejected by automated validation
+2026-12-21,Ollama - Qwen 2.5 1.5B,Generate BFSI sponsor commentary,AI generalised improvements across all participants,Draft rejected by automated validation
+2026-12-22,Ollama - Qwen 2.5 1.5B,Generate Defence sponsor commentary,AI included unsupported numerical and ROI claims,Draft rejected by automated validation
+2026-12-22,Ollama - Qwen 2.5 1.5B,Generate BFSI sponsor commentary,AI included numerical and universal participant claims,Draft rejected by automated validation
+2026-12-22,Python validation logic,Check AI-generated commentary,Implemented checks for numerical claims significance causation and unsupported generalisations,Restricted commentary rejected
+2026-12-22,Python human approval workflow,Record human review,Tested approval rejection and duplicate decision prevention,All three human approval tests passed
